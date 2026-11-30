@@ -2,9 +2,6 @@ package coursehub.practice3.task15;
 
 import java.util.List;
 
-// Движок: знает только контракт EnrollmentPolicy.
-// Ни одного instanceof/switch по классам правил -- только вызов
-// check() (virtual dispatch) и exhaustive switch по sealed-результату.
 public class EnrollmentService {
     private final List<EnrollmentPolicy> policies;
 
@@ -22,7 +19,7 @@ public class EnrollmentService {
     {
         List<EnrollmentResult> results = new java.util.ArrayList<>();
         for (EnrollmentPolicy policy : policies)
-            results.add(policy.check()); // dynamic dispatch
+            results.add(policy.check());
         return results;
     }
 

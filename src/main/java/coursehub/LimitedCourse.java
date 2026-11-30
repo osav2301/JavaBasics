@@ -1,9 +1,5 @@
 package coursehub;
 
-/**
- * Курс с ограничениями на зачисление, продублированный из practice3/task15.
- * Level наследуется от Course и задаётся через новый конструктор.
- */
 public class LimitedCourse extends Course {
     private int spaceLeft;
     private String prerequisites;
@@ -37,12 +33,7 @@ public class LimitedCourse extends Course {
     }
 
     public LimitedCourse(
-            long id,
-            String title,
-            int duration,
-            int spaceLeft,
-            String prerequisites,
-            int minAge)
+            long id, String title, int duration, int spaceLeft, String prerequisites, int minAge)
     {
         this(id, title, duration, spaceLeft, prerequisites, minAge, Level.BASIC);
     }

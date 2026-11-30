@@ -52,7 +52,7 @@ public class LimitedCourse extends Course {
         if (spaceLeft > 0)
             this.spaceLeft = spaceLeft;
         else
-            spaceLeft = 0;
+            this.spaceLeft = 0;
     }
 
     public void setPrerequisites(String prerequisites)

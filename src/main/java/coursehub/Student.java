@@ -1,9 +1,5 @@
 package coursehub;
 
-/**
- * Учебная модель студента, продублированная из practice3/task15.
- * Старая версия остаётся на месте, чтобы не ломать предыдущие задания.
- */
 public class Student {
     private int age;
     private String completedCourses;

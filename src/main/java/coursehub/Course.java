@@ -90,8 +90,19 @@ public class Course {
     }
     public void completeHours(int hours)
     {
-        if (remainingHours() < hours) {
+        if (remainingHours() < hours || hours < 0) {
             System.out.println("ERR");
+        } else {
+            this.completedHours += hours;
+        }
+    }
+
+    public void completeHoursThrows(int hours)
+    {
+        if (remainingHours() < hours || hours < 0) {
+            throw new IllegalArgumentException(
+                    "IllegalArgumentException at completeHoursThrows: hours not in 0 < hours < "
+                    + "remainingHours");
         } else {
             this.completedHours += hours;
         }
